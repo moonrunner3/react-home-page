@@ -1,50 +1,32 @@
-import Navbar from './navbar'
-import Hero from './Hero'
-import FeatureCard from './FeatureCard'
-import Footer from './Footer'
-import Aboutpage from './Aboutpage'
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import Login from './pages/Login'
+import Registration from './pages/Registration'
+import Home from "./Home"
 
 function App() {
   return (
-    <div className="min-h-screen bg-gray-50">
-      <Navbar />
-      <Hero />
+    <BrowserRouter>
+      <Routes>
 
-       <section className="max-w-6xl mx-auto px-6 py-16">
+        <Route
+          path="/"
+          element={<Login />}
+        />
 
-        <h2 className="text-3xl font-bold text-center mb-10">
-          What You Will Learn
-        </h2>
-     
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <Route
+          path="/Home"
+          element={<Home />}
+        />
 
-          <FeatureCard
-            title="Learn React"
-            description="Understand React from the basics."
-          />
+        <Route
+          path="/Registration"
+          element={<Registration />}
+        />
 
-          <FeatureCard
-            title="Build Projects"
-            description="Practise by building real applications."
-          />
-
-          <FeatureCard
-            title="Get Job Ready"
-            description="Develop practical development skills."
-          />
-
-          <FeatureCard
-            title="Master JavaScript"
-            description="Learn JavaScript through practical exercises."
-          />
-
-        </div>
-
-      </section>
-      <Aboutpage />
-      <Footer />
-    </div>
+      </Routes>
+    </BrowserRouter>
   )
-};
+}
 
-export default App;
+export default App
+

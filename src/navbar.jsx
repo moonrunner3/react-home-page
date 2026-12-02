@@ -7,7 +7,7 @@ function Navbar() {
       </h2>
 
       <ul className="hidden md:flex gap-8 text-gray-600 font-medium">
-        <li className="hover:text-blue-600 cursor-pointer">Home</li>
+       <li className="hover:text-blue-600 cursor-pointer">Home</li>
         <a href="#Aboutpage"><li className="hover:text-blue-600 cursor-pointer" >About</li></a>
         <li className="hover:text-blue-600 cursor-pointer">Contact</li>
       </ul>
